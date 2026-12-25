@@ -4,36 +4,43 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Spraay // .NET Dev & Spec-Driven AI Architect</title>
-  <link rel="preconnect" href="https://googleapis.com">
-  <link rel="preconnect" href="https://gstatic.com" crossorigin>
-  <link href="https://googleapis.com" rel="stylesheet">
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <!-- Ambient Radar & CRT Scanline -->
   <div class="crt-scanline" aria-hidden="true"></div>
   <div class="radar-sweep" aria-hidden="true"></div>
+  <div id="alert-overlay" class="alert-overlay" aria-hidden="true">
+    <div class="alert-banner" id="alert-banner-text">KIROV REPORTING // LEGACY CODEBASE TARGETED</div>
+  </div>
+  <div id="kirov-blimp" class="kirov-blimp" aria-hidden="true">
+    <span class="blimp-icon">🛸</span>
+    <span class="blimp-label">KIROV AIRSHIP // DROPPING CLEAN ARCHITECTURE</span>
+  </div>
 
-  <div class="container">
-    <!-- Top Tactical Bar -->
+  <div class="container" id="main-container">
     <header class="topbar reveal" style="--delay: 0.05s">
       <div class="status-group">
         <span class="pulse"></span>
         <span class="glitch-text" data-text="COMMAND CENTER ONLINE // @SPRAAY">COMMAND CENTER ONLINE // @SPRAAY</span>
       </div>
       <div class="controls">
+        <button class="tactical-btn kirov-btn" onclick="deployKirov()" title="Deploy Kirov Airship">
+          <span>🚀 DEPLOY KIROV</span>
+        </button>
+        <button class="tactical-btn nuke-btn" onclick="launchNuke()" title="Nuke Legacy Boilerplate">
+          <span>☢️ NUKE LEGACY</span>
+        </button>
         <div class="lang-switch" role="group" aria-label="Language switcher">
           <button class="lang-btn active" id="btn-en" onclick="setLang('en')">EN</button>
           <button class="lang-btn" id="btn-pl" onclick="setLang('pl')">PL</button>
         </div>
-        <a href="https://github.com" target="_blank" rel="noopener" class="gh-link">
+        <a href="https://github.com/Spraay" target="_blank" rel="noopener" class="gh-link">
           <span>GitHub</span>
           <span class="arrow">↗</span>
         </a>
       </div>
     </header>
 
-    <!-- Hero -->
     <section class="hero reveal" style="--delay: 0.15s">
       <div class="hud-corner tl"></div>
       <div class="hud-corner tr"></div>
@@ -63,7 +70,6 @@
       </div>
     </section>
 
-    <!-- How I Build -->
     <section class="section reveal" style="--delay: 0.25s">
       <div class="section-header green">
         <h2 data-lang="en">🧠 How I Build (No BS)</h2>
@@ -116,7 +122,6 @@
       </div>
     </section>
 
-    <!-- What Makes My Blood Boil -->
     <section class="section reveal" style="--delay: 0.35s">
       <div class="section-header red">
         <h2 data-lang="en">🦖 What Makes My Blood Boil</h2>
@@ -124,7 +129,7 @@
         <div class="section-line"></div>
       </div>
 
-      <div class="grid-2">
+      <div class="grid-2" id="legacy-grid">
         <article class="card boil spotlight-card">
           <div class="hud-corner tl"></div>
           <div class="hud-corner br"></div>
@@ -160,3 +165,35 @@
           <h3 data-lang="en">Crippling Modern C#</h3>
           <h3 data-lang="pl">Kastrowanie nowoczesnego C#</h3>
           <p data-lang="en">
+            Turning off <code>nullable</code>, ignoring <code>record</code>s, <code>required</code>, or pattern matching just because you're too lazy to learn why brilliant language designers and the community built them to make C# top-tier. If you still disable <code>nullable</code>, do the industry a favor, grab a shovel, and go dig ditches instead.
+          </p>
+          <p data-lang="pl">
+            Wyłączanie <code>nullable</code> i olewanie nowości (<code>record</code>, <code>required</code>, pattern matching), bo nie chce się ruszyć głową i zrozumieć, po co najtęższe umysły z zespołu .NET i społeczność je wprowadzają. Jeśli nadal uważasz, że wyłączenie <code>nullable</code> to dobry pomysł – złap za łopatę, idź kopać rowy i nie rób więcej krzywdy tej branży.
+          </p>
+        </article>
+
+        <article class="card boil spotlight-card">
+          <div class="hud-corner tl"></div>
+          <div class="hud-corner br"></div>
+          <span class="card-code">ALERT // LEGACY-04</span>
+          <h3 data-lang="en">Clueless Business Stakeholders</h3>
+          <h3 data-lang="pl">Debile z biznesu</h3>
+          <p data-lang="en">
+            Suits who refuse to fund modernization because they don't see immediate "profit" in it—completely blind to the massive financial bleed caused by legacy rot, where you can't polish a turd and every trivial feature takes weeks of agony instead of hours.
+          </p>
+          <p data-lang="pl">
+            Garnitury, które nie widzą „zysku” w unowocześnianiu aplikacji, zamiast policzyć realne straty wynikające z tego, że ze starego gówna bata nie ukręcisz i każdą prostą rzecz rzeźbi się tygodniami zamiast w kilka godzin.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <footer>
+      <span id="footer-status">KIROV REPORTING // BUILT WITHOUT GENERIC REPOSITORY</span>
+      <a href="https://github.com/Spraay" target="_blank" rel="noopener">github.com/Spraay</a>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
